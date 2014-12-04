@@ -1,0 +1,1 @@
+The footer will have a link to discussion
