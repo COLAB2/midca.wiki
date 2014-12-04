@@ -1,1 +1,1 @@
-The footer will have a link to discussion
+Go to [discussion](https://github.com/mclumd/MIDCA/wiki/Discussion) page
