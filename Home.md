@@ -6,5 +6,5 @@ We will try to maintain the start of a public resource for MIDCA. Eventually we 
 
 # Discussions
 
-1. Incrementally complex demo examples
+1. Incrementally complex [demo examples](https://github.com/mclumd/MIDCA/wiki/Demo-Examples)
 
