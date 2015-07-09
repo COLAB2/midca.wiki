@@ -2,9 +2,9 @@
 
 When you run MIDCA with interactive mode enabled (by default) the following are commands that are available. Examples are from examples/simple_run_arson.py
 
-##### skip
+##### skip (optional argument x)
 
-Skips ahead one full cycle using
+Skips ahead x cycles, or one full cycle if x is not given, using
 
     PhaseManager.one_cycle(verbose = 0, pause = 0)
 
@@ -26,15 +26,13 @@ In this example, the 'Eval' phases finishes, then the user enters 'skip', and th
 
 ##### show
 
-Displays the world using the display function which can be set when PhaseManager is initiated. In our example, it is set in examples/predicateworld.py
+Displays the world using the display function which can be set when PhaseManager is instantiated. In our example, it is set in examples/predicateworld.py
 
     myMidca = base.PhaseManager(world, display = asqiiDisplay)
 
 Continuing with our example, we get the following output:
 
     Next MIDCA command:  show
-                            
-                            
                             
         -------              
        |  B_  |              
