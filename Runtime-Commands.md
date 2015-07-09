@@ -42,3 +42,28 @@ Continuing with our example, we get the following output:
         -------        -------
     ------------------------------------------
 
+##### log
+
+Prompts user to enter a message which will be written to the log file. If the user doesn't enter a message, no log message is written.
+
+    ****** Starting Plan Phase ******
+    No goals received by planner. Skipping planning.
+    Next MIDCA command:  log
+    Input the text to add to MIDCA's log file. Leave empty and press enter to cancel
+    
+    This is a useful log message
+    Next MIDCA command: 
+
+And then if we check the log file, we see our message:
+
+    $tail log
+    11:53.632525 - 3 cycles finished.
+
+    11:57.407064 - ****** Starting Plan Phase ******
+
+    11:57.407396 - Running module <MIDCA.modules.planning.PyHopPlanner
+    11:57.407523 - Memory access at key __world states
+    11:57.407660 - Memory access at key __current goals
+    11:57.407800 - No goals received by planner. Skipping planning.
+
+    13:48.705285 - This is a useful log message
