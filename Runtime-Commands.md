@@ -76,7 +76,7 @@ Generates a visual representation of the current goal graph. __Requirement:__ Us
 
 or downloaded here: (http://www.graphviz.org/). This has not been tested on Windows or Mac yet, only Ubuntu. \#TODO
 
-__Example__: 
+Example: 
 
 Suppose that MIDCA had 3 block stacking goals and generated a goal to put out a fire.
 
