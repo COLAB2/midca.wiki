@@ -83,5 +83,7 @@ Example:
 
     Drawing of current goal graph written to goalgraph.pdf
 
-In this example, goalgraph.pdf is:  
+In this example, goalgraph.pdf is: 
+
+![Goal Graph Example](https://raw.githubusercontent.com/mclumd/MIDCA/master/docs/wiki/goal-graph-example.png) 
  
