@@ -67,3 +67,21 @@ And then if we check the log file, we see our message:
     11:57.407800 - No goals received by planner. Skipping planning.
 
     13:48.705285 - This is a useful log message
+
+##### drawgoalgraph
+
+Generates a visual representation of the current goal graph. __Requirement:__ Using this command requires you have graphviz installed. If you are on linux, this can probably be installed via 
+
+    sudo apt-get install graphviz
+
+or downloaded here: (http://www.graphviz.org/). This has not been tested on Windows or Mac yet, only Ubuntu. \#TODO
+
+Example: 
+
+    Next MIDCA command:  drawgoalgraph
+    Input file name ending in .pdf or press enter to use default filename: goalgraph.pdf
+
+    Drawing of current goal graph written to goalgraph.pdf
+
+In this example, goalgraph.pdf is:  
+ 
