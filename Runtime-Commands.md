@@ -76,12 +76,28 @@ Generates a visual representation of the current goal graph. __Requirement:__ Us
 
 or downloaded here: (http://www.graphviz.org/). This has not been tested on Windows or Mac yet, only Ubuntu. \#TODO
 
-Example: 
+__Example__: 
 
+Suppose that MIDCA had 3 block stacking goals and generated a goal to put out a fire.
+
+    ****** Starting Intend Phase ******
+    Selecting goal(s): Goal(B_, D_, predicate: on) Goal(A_, B_, predicate: on) Goal(D_, C_, predicate: on)
+
+and a few phases later...
+
+    ****** Starting Interpret Phase ******
+    No anomaly detected.
+    MIDCA already has a block stacking goal. Skipping TF-Tree stacking goal generation
+    TF-Tree goal generated: Goal(A_, negate: True, predicate: onfire)
+    Please input a goal if desired. Otherwise, press enter to continue
+
+    ****** Starting Eval Phase ******
+    Not all goals achieved; Goal(B_, D_, predicate: on) is not true.
     Next MIDCA command:  drawgoalgraph
     Input file name ending in .pdf or press enter to use default filename: goalgraph.pdf
 
     Drawing of current goal graph written to goalgraph.pdf
+    Next MIDCA command:
 
 In this example, goalgraph.pdf is: 
 
