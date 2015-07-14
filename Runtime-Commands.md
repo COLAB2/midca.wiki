@@ -115,3 +115,6 @@ In this example, goalgraph.pdf is:
 ##### q
 
 Quit MIDCA
+
+##### memorydump
+
