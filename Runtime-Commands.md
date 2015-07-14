@@ -1,6 +1,6 @@
-### The following commands can be used during runtime
+# The following commands can be used during runtime
 
-When you run MIDCA with interactive mode enabled (by default) the following are commands that are available. Examples are from examples/simple_run_arson.py
+When you run MIDCA with interactive mode enabled (by default) the following commands are available. Examples are from examples/simple_run_arson.py
 
 ### skip (optional argument x)
 
