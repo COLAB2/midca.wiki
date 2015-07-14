@@ -2,7 +2,7 @@
 
 When you run MIDCA with interactive mode enabled (by default) the following are commands that are available. Examples are from examples/simple_run_arson.py
 
-##### skip (optional argument x)
+### skip (optional argument x)
 
 Skips ahead x cycles, or one full cycle if x is not given, using
 
@@ -24,7 +24,7 @@ Example:
 
 In this example, the 'Eval' phases finishes, then the user enters 'skip', and the phases Intend, Plan, Act, Simulate, Perceive, Interpret, and Eval are executed in that order. A full cycle was finished.
 
-##### show
+### show
 
 Displays the world using the display function which can be set when PhaseManager is instantiated. In our example, it is set in examples/predicateworld.py
 
@@ -42,7 +42,7 @@ Continuing with our example, we get the following output:
         -------        -------
     ------------------------------------------
 
-##### log
+### log
 
 Prompts user to enter a message which will be written to the log file. If the user doesn't enter a message, no log message is written.
 
@@ -68,7 +68,7 @@ And then if we check the log file, we see our message:
 
     13:48.705285 - This is a useful log message
 
-##### drawgoalgraph
+### drawgoalgraph
 
 Generates a visual representation of the current goal graph. __Requirement:__ Using this command requires you have graphviz installed. If you are on linux, this can probably be installed via 
 
@@ -104,17 +104,17 @@ In this example, goalgraph.pdf is:
 ![Goal Graph Example](https://raw.githubusercontent.com/mclumd/MIDCA/master/docs/wiki/goal-graph-example.png) 
  
 
-##### printtrace
+### printtrace
 
-##### drawtrace
+### drawtrace
 
-##### change
+### change
 
-##### help
+### help
 
-##### q
+### q
 
 Quit MIDCA
 
-##### memorydump
+### memorydump
 
