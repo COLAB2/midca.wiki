@@ -6,7 +6,7 @@ We will try to maintain the start of a public resource for MIDCA. Eventually we 
 
 [How To Guide](https://github.com/mclumd/MIDCA/wiki/How-To)
 
-[Currently Implemented MIDCA Runtime Commands](https://github.com/mclumd/MIDCA/wiki/Runtime-Commands)
+[Interactive Runtime Commands](https://github.com/mclumd/MIDCA/wiki/Runtime-Commands)
 
 ---
 
