@@ -1,4 +1,4 @@
-# The following commands can be used during runtime
+# Interactive Runtime Commands
 
 When you run MIDCA with interactive mode enabled (by default) the following commands are available. Examples are from examples/simple_run_arson.py
 
