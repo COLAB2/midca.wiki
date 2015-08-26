@@ -108,11 +108,17 @@ In this goal graph the goal putoutfire has more priority than the block stacking
 
 ### printtrace
 
+This will output a text representation of the entire trace up until the last phase executed by MIDCA.
+
 ### drawtrace
+
+This will create a pdf file showing a more visual depiction (linear graph) of the trace of execution. When prompted for the file name for the pdf file, if the user doesn't specify, then the filename will default to trace.pdf and will be in the current directory (the directory in which MIDCA was started).
 
 ### change
 
 ### help
+
+Displays the possible commands that can be given to MIDCA during runtime (the commands detailed here).
 
 ### q
 
