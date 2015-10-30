@@ -10,4 +10,3 @@ Steps taken:
 
 3. next change the function that converts midca's world state into a state used by the planner. These are the functions 'pyhop_state_from_world' and 'pyhop_tasks_from_goals' located at the bottom of modules.planning.py
 
-4. to be continued ...
