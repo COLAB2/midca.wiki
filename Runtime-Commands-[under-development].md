@@ -126,3 +126,7 @@ Quit MIDCA
 
 ### memorydump
 
+### toggle meta verbose
+
+Turn off / on meta output. It is useful to turn this off to reduce the amount of text seen while running MIDCA. The first time you run this command it will turn the meta output OFF and then you can turn it on later by running the command again.
+
