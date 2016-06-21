@@ -6,10 +6,5 @@ For help or questions, email wsri-midca-help@wright.edu
 
 ---
 
-[How To Guide](https://github.com/mclumd/MIDCA/wiki/How-To)
+[How To Guide](How-To)
 
----
-
-## Discussions
-
-1. Incrementally complex [demo examples](https://github.com/mclumd/MIDCA/wiki/Demo-Examples)
