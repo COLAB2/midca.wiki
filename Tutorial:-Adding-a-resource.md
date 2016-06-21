@@ -1,5 +1,3 @@
-Please note this page is under construction and not yet complete.
-
 In this tutorial I'm going to list the steps taken to modify the domain and relevant parts of MIDCA to add a resource into blocks world: mortar. The essential idea of mortar is that it allows building more "stable" towers. Mortar can be applied in between two blocks during a stack operation, and can be removed during an unstack operation.
 
 Steps taken:
