@@ -1,4 +1,4 @@
-The following are example scripts that come with MIDCA. These scripts are meant to be run via command line. For most of these scripts, it will wait for you to enter a command (or press enter) to continue the script. Each time you press enter the script will continue to the next phase of execution. For a list of all commands, see [Runtime Commands](wiki/Runtime-Commands)
+The following are example scripts that come with MIDCA. These scripts are meant to be run via command line. For most of these scripts, it will wait for you to enter a command (or press enter) to continue the script. Each time you press enter the script will continue to the next phase of execution. For a list of all commands, see [Runtime Commands](Runtime-Commands)
 
 ### chicken_run.py
 
