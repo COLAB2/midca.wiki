@@ -12,7 +12,8 @@ For help or questions, email **wsri-midca-help@wright.edu**
 
 [Frequently Asked Questions](F.A.Q.)
 
-[Modifying the Source Code](How-To:-Customizing-the-Code)
+[Modifying the Source Code](Modifying-the-Source-Code)
+
 
 ---
 See the sidebar for other useful wiki pages. This wiki is under active development (just like MIDCA). If you can't find something you're looking for, email us at **wsri-midca-help@wright.edu**
