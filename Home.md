@@ -8,8 +8,6 @@ For help or questions, email wsri-midca-help@wright.edu
 
 [How To Guide](https://github.com/mclumd/MIDCA/wiki/How-To)
 
-[Interactive Runtime Commands](https://github.com/mclumd/MIDCA/wiki/Runtime-Commands)
-
 ---
 
 ## Discussions
