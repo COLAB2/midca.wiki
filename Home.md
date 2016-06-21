@@ -5,10 +5,15 @@ We will try to maintain the start of a public resource for MIDCA. Eventually we 
 For help or questions, email **wsri-midca-help@wright.edu**
 
 ---
+
 [Getting Started](Getting-Started)
+
 [Running MIDCA Example Scripts](Running-Example-Scripts)
+
 [Frequently Asked Questions](F.A.Q.)
+
 [Modifying the Source Code](How-To:-Customizing-the-Code)
+
 ---
 See the sidebar for other useful wiki pages. This wiki is under active development (just like MIDCA). If you can't find something you're looking for, email us at **wsri-midca-help@wright.edu**
 
