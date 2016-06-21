@@ -6,8 +6,6 @@ This script runs a simple version of MIDCA in a trivial domain where chickens cr
 
 To see the current state, run the command: `show`
 
-### simple_run.py
-
 ### cogsci_demo.py
 
 This script runs a version of MIDCA in the arsonist domain. The arsonist domain (Paisner, Matt, et al. 2013) is a blocksworld-based domain with an unseen arsonist lighting blocks on fire (fire is a dynamic quality of the arsonist domain; at any time a block can be put on fire regardless of the agent's actions). Goals will be automatically created by TF-Trees (see Maynord, Michael, et al. (2013) for more detail) in the Interpret phase. The user is also able to insert goals.
