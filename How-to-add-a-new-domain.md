@@ -10,6 +10,10 @@ When adding a domain into MIDCA, we need to make changes in multiple places. Bri
 
 In the MIDCA startup script, you specify both the domain and state files that MIDCA will use (see examples/cogsci_demo.py and look for where _domainFile_ and _stateFile_ are used). If you are adding new domain and state files, you need to change these values in your MIDCA startup script.
 
+2. Changing the planner operators and methods (the following assumes you are using PyHOP)
+
+  * 
+
 .... more coming later :)
 
 
