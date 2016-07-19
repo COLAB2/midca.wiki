@@ -4,9 +4,9 @@ When adding a domain into MIDCA, we need to make changes in multiple places. Bri
 
 1. Changing MIDCA's simulator
 
-* _worldsim/domains/_ contains the logic for MIDCA states (types, predicates, and operators) that MIDCA's simulator will use (see worldsim/domains/blocksworld.sim) for an example
+  * _worldsim/domains/_ contains the logic for MIDCA states (types, predicates, and operators) that MIDCA's simulator will use (see worldsim/domains/blocksworld.sim) for an example
 
-* _worldsim/states/_ contain the starting states for MIDCA.
+  * _worldsim/states/_ contain the starting states for MIDCA.
 
 In the MIDCA startup script, you specify both the domain and state files that MIDCA will use (see examples/cogsci_demo.py and look for where _domainFile_ and _stateFile_ are used). If you are adding new domain and state files, you need to change these values in your MIDCA startup script.
 
