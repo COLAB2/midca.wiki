@@ -12,7 +12,10 @@ In the MIDCA startup script, you specify both the domain and state files that MI
 
 2. Changing the planner operators and methods (the following assumes you are using PyHOP)
 
-  * 
+  * The planning methods and operators used by PyHOP are located under modules/_plan/ and generally you have a file for the methods and a separate file for the operatrs (i.e. methods_mortar.py and operators_mortar.py)
+
+
+    
 
 .... more coming later :)
 
