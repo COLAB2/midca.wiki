@@ -12,12 +12,22 @@ When adding a domain into MIDCA, we need to make changes in multiple places. Bri
 
 2. Changing the planner operators and methods (the following assumes you are using PyHOP)
 
-  * The planning methods and operators used by PyHOP are located under modules/_plan/ and generally you have a file for the methods and a separate file for the operatrs (i.e. methods_mortar.py and operators_mortar.py)
+  * The planning methods and operators used by PyHOP are located under modules/_plan/ and generally you have a file for the methods and a separate file for the operators (i.e. methods_mortar.py and operators_mortar.py)
 
+3. Finally, you need a translation function from MIDCA states into PyHop states. Looking at the current examples is the easiest way to see how this is done. Basically MIDCA's state consists of multiple facts like
 
-    
+    BLOCK(A_)
+    BLOCK(B_)
+    on(A_,B_)
+    clear(A_)
 
-.... more coming later :)
+and the PyHop state's use state variable representation, so the same state is
+
+   state.pos = {A_:B_}
+   state.clear = {A_:True, B_:False}
+
+where _state_ is a pyhop.State() object. You will likely be able to copy the code found in the pyhop_state_from_world() and pyhop_tasks_from_goals() and modify it to suit your needs.
+
 
 
 
