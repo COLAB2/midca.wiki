@@ -104,7 +104,7 @@ In this example, goalgraph.pdf is:
 ![Goal Graph Example](https://raw.githubusercontent.com/mclumd/MIDCA/master/docs/wiki/goal-graph-example.png) 
  
 
-In this goal graph the goal putoutfire has more priority than the block stacking goals. For more details on the goal graph see: **coming soon** 
+In this goal graph the goal !onfire(A_) has more priority than the block stacking goals. For more details on the goal graph see: **coming soon** 
 
 ### printtrace
 
