@@ -1,5 +1,7 @@
 _Please note these instructions will likely become outdated when issue [#3](../issues/3) is addressed._
 
+**The location of domain-related files has changed, this documentation has yet to be updated**
+
 When adding a domain into MIDCA, we need to make changes in multiple places. Briefly, we need to change MIDCA's simulator (under the worldsim/ folder), we need to change the methods and operators that the planner will use (under modules/_plan/ folder), and we also need to change the translation function which converts MIDCA states to planner usable states (this is found in modules/planning.py)
 
 1. Changing MIDCA's simulator
