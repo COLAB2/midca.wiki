@@ -1,10 +1,15 @@
 To add a new domain into MIDCA, most of the domain-specific material will be located in the domains/ folder. Here you add a sub-folder with the name of your domain. Domain folders are structured as follows:
 
 > MIDCA/
+
 >   domains/
+
 >     <your-new-domain>/
+
 >       domains/
+
 >       states/
+
 >       plan/
     
 
