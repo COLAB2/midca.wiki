@@ -1,6 +1,21 @@
-_Please note these instructions will likely become outdated when issue [#3](../issues/3) is addressed._
+To add a new domain into MIDCA, most of the domain-specific material will be located in the domains/ folder. Here you add a sub-folder with the name of your domain. Domain folders are structured as follows:
 
-**The location of domain-related files has changed, this documentation has yet to be updated**
+`MIDCA/`
+  `domains/`
+    `<your-new-domain>/`
+      `domains/`
+      `states/`
+      `plan/`
+
+
+<your-new-domain>/domains/ contains the .sim files that contain the logic for states (types, predicates, and operators) that MIDCA's simulator will use (see domains/blocksworld/domains/arsonist.sim) for an example. MIDCA only ever uses one of these .sim files, but often users want to have variations of the domain, and therefore there are multiple .sim files.
+
+<your-new-domain>/states/ contains the contain the starting states for MIDCA. See (domains/blocksworld/states/defstate_fire.sim) for an example. 
+
+
+
+
+
 
 When adding a domain into MIDCA, we need to make changes in multiple places. Briefly, we need to change MIDCA's simulator (under the worldsim/ folder), we need to change the methods and operators that the planner will use (under modules/_plan/ folder), and we also need to change the translation function which converts MIDCA states to planner usable states (this is found in modules/planning.py)
 
