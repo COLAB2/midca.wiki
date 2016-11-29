@@ -7,7 +7,7 @@ To add a new domain into MIDCA, most of the domain-specific material will be loc
       * states/
       * plan/
     
-<your-new-domain>/domains/ contains the .sim files that contain the logic for states (types, predicates, and operators) that MIDCA's simulator will use (see domains/blocksworld/domains/arsonist.sim) for an example. MIDCA only ever uses one of these .sim files, but often users want to have variations of the domain, and therefore there are multiple .sim files.
+_your-new-domain_/domains/ contains the .sim files that contain the logic for states (types, predicates, and operators) that MIDCA's simulator will use (see domains/blocksworld/domains/arsonist.sim) for an example. MIDCA only ever uses one of these .sim files, but often users want to have variations of the domain, and therefore there are multiple .sim files.
 
 <your-new-domain>/states/ contains the contain the starting states for MIDCA. See (domains/blocksworld/states/defstate_fire.sim) for an example. 
 
