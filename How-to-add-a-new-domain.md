@@ -4,7 +4,7 @@ MIDCA/
 
   domains/
 
-    <<your-new-domain>>/
+    _your-new-domain_/
 
       domains/
 
