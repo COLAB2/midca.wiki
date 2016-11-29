@@ -20,6 +20,9 @@ _your-new-domain_/util.py is a file that contains any domain specific utility fu
 Adding a new domain into MIDCA requires various domain knowledge, and this is all organized into the structure shown above. Mostly, this is to make it convenient to locate anything specific to a domain. When writing startup script of MIDCA, the domain location needs to be given (see `examples/cogsci_demo.py` for an example). 
 
 
+***
+
+
 This is summarized in the following steps:
 
 1. add a new folder under MIDCA/domains/ (i.e. MIDCA/domains/my_new_domain/)
@@ -32,6 +35,6 @@ This is summarized in the following steps:
 
 5. Customize your script to run the domain by changing the following variables and choosing which modules you want to use
 
-6. (IMPORTANT) modify MIDCA/setup.py to include the new domain folder, i.e. add the following to the list:
+6. (IMPORTANT) modify MIDCA/setup.py to include the new domain folder
 
 
