@@ -6,7 +6,7 @@
 
 There you go! You should now be able to run MIDCA with the scripts from the examples folder.
 
-# Running Examples  
+
 
 
 
