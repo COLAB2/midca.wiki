@@ -161,6 +161,8 @@ Quit MIDCA
 
 ### memorydump
 
+This will allow you to see variables in MIDCA's memory. This is useful when you want to see the value of some variable. You can either see all the variables and their values, or you can enter a single variable name and just see that value. If MIDCA has been running a long time, the output may take up more than the screen, therefore just looking for the variable you'd like can save space. 
+
 ### toggle meta verbose
 
 Turn off / on meta output. It is useful to turn this off to reduce the amount of text seen while running MIDCA. The first time you run this command it will turn the meta output OFF and then you can turn it on later by running the command again.
