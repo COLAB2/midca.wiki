@@ -116,6 +116,41 @@ This will create a pdf file showing a more visual depiction (linear graph) of th
 
 ### change
 
+This will allow you change the state of the world. You can either give a file name to be loaded, or you can enter atoms one at a time. Here is an example with blocksworld (examples/cogsci_demo.py):
+
+    ****** Starting Simulate Phase ******
+    
+    Simulator: no actions selected yet by MIDCA.
+              / \
+             /   \
+            /  D_ \
+            -------
+           |  B_  |
+            -------
+            -------        -------
+           |  A_  |       |  C_  |
+            -------        -------
+    ------------------------------------------
+    
+    Next MIDCA command:  change
+    Enter 'clear' to clear the world state, 'file' to input a state file name, or nothing to finish. Otherwise, enter
+    changes to the world state. Use ! to negate atoms or remove objects, e.g. !on(A,B). Note that syntax is shared
+    with state files in midca/worldsim/states, and each command must be on it's own line.
+    
+    Next change:  on(D_,C_)
+    Change applied
+    Next change:  !on(D_,B_)
+    Change applied
+    Next change:
+    Next MIDCA command:  show
+            -------          / \
+           |  B_  |         /   \
+            -------        /  D_ \
+            -------        -------
+           |  A_  |       |  C_  |
+            -------        -------
+    ------------------------------------------
+    
 ### help
 
 Displays the possible commands that can be given to MIDCA during runtime (the commands detailed here).
