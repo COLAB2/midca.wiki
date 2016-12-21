@@ -1,2 +1,1 @@
-Test
-![Arch](https://drive.google.com/open?id=0B20nF1x2Cg5MY1Q4VXh4Q1JTWVU)
+[MIDCA Architecture](https://drive.google.com/file/d/0B20nF1x2Cg5MY1Q4VXh4Q1JTWVU/view)
