@@ -1,7 +1,7 @@
 The following is a non-exhaustive list of publications that are related to MIDCA. If you feel a publication is missing, please email wsri-midca-help@wright.edu
 
+* Cox, Michael T., Dannenhauer, Dustin, & Kontrakunta, Sravya. "Goal operations for cognitive systems." To appear in Proceedings of the Thirty-first AAAI Conference on Artificial Intelligence. Palo Alto, CA: AAAI Press. 2017. [PDF](https://1drv.ms/b/s!AhB9ph1AGtD9lnDmDgwm4ScJj1vJ)
 * Cox, Michael T. "A model of planning, action, and interpretation with goal reasoning." In Proceedings of the Fourth Annual Conference on Advances in Cognitive Systems 2016 (pp. 48-63). Palo Alto, CA: Cognitive Systems Foundation. 2016. [PDF](https://1drv.ms/b/s!AhB9ph1AGtD9lnIGIBMpOU2eWqtm)
 * Cox, Michael T., et al. "MIDCA: A metacognitive, integrated dual-cycle architecture for self-regulated autonomy." In Proceedings of the Thirtieth AAAI Conference on Artificial Intelligence, Vol. 5 (pp. 3712-3718). Palo Alto, CA: AAAI Press. 2013. [PDF](https://1drv.ms/b/s!AhB9ph1AGtD9lnP4znn2G3eqisfa)
-* Cox, Michael T., Dannenhauer, Dustin, & Kontrakunta, Sravya. "Goal operations for cognitive systems." To appear in Proceedings of the Thirty-first AAAI Conference on Artificial Intelligence. Palo Alto, CA: AAAI Press. 2017. [PDF](https://1drv.ms/b/s!AhB9ph1AGtD9lnDmDgwm4ScJj1vJ)
 * Maynord, Michael, et al. "Data-driven goal generation for integrated cognitive systems." 2013 AAAI Fall Symposium Series. 2013. [PDF](http://www.aaai.org/ocs/index.php/FSS/FSS13/paper/viewFile/7618/7533)
 * Paisner, Matt, et al. "Goal-driven autonomy in dynamic environments." Goal Reasoning: Papers from the ACS Workshop. 2013. [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.646.3676&rep=rep1&type=pdf#page=82)
