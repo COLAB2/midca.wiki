@@ -1,4 +1,4 @@
-The following is a non-exhaustive list of publications that are related to MIDCA. If you feel a publication is missing, please email wsri-midca-help@wright.edu
+The following is a non-exhaustive list of publications that are related to MIDCA. See also [PDF](https://drive.google.com/file/d/0B20nF1x2Cg5MNEZoQVBrdW1UQUk/view?usp=sharing). If you feel a publication is missing, please email wsri-midca-help@wright.edu
 
 * Cox, Michael T., Dannenhauer, Dustin, & Kontrakunta, Sravya. "Goal operations for cognitive systems." To appear in Proceedings of the Thirty-first AAAI Conference on Artificial Intelligence. Palo Alto, CA: AAAI Press. 2017. [PDF](https://1drv.ms/b/s!AhB9ph1AGtD9lnDmDgwm4ScJj1vJ)
 * Cox, Michael T. "A model of planning, action, and interpretation with goal reasoning." In Proceedings of the Fourth Annual Conference on Advances in Cognitive Systems 2016 (pp. 48-63). Palo Alto, CA: Cognitive Systems Foundation. 2016. [PDF](https://1drv.ms/b/s!AhB9ph1AGtD9lnIGIBMpOU2eWqtm)
