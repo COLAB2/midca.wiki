@@ -3,13 +3,13 @@ MIDCA uses three different planners:
 2- Jshop planner
 3- A* planner
 
-#HTN Planner
+#HTN Planners
 
 
-## Pyhop
+## Pyhop Planner
 Pyhop is a SHOP-like planner written in Python. 
 
-## Jshop planner 
+## Jshop Planner 
 Jshop is the Java implementation of SHOP planner. 
 Domain file: operators, methods, axioms
 Problem file:  initial state, initial task list (goals)
