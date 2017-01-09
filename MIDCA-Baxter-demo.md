@@ -14,8 +14,9 @@ published
 **LOC_TOPIC**: the topic on which point commands from MIDCA are published.
 * must be changed in asynch.py and in point effector node (garbbing.py
     reads asynch's value)
-GRAB_TOPIC, RELEASE_TOPIC, RAISE_TOPIC: the topics on which grabbing, releasing and raising commands from MIDCA are published.
-*must be changed in asynch.py and in point effector node (garbbing.py
+
+**GRAB_TOPIC, RELEASE_TOPIC, RAISE_TOPIC**: the topics on which grabbing, releasing and raising commands from MIDCA are published.
+* must be changed in asynch.py and in point effector node (garbbing.py
     reads asynch's value)
 
 I. External steps (sensors and effectors)
