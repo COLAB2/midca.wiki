@@ -1,8 +1,8 @@
 We are working toward cooperative interaction between humans and machines by starting with a small instructional problem for the robot to accomplish. Human asks the robot to pick up a colored block. Robot needs to understand what the human wants and create a plan to achieve it. MIDCA architecture provides the reasoning to processes the command and execute the right actions.
-• **Speech to text**: Audio signal is translated to text string.
-• **Infer goal**: The text is mapped to user intent.
-• **Create plan**: The SHOP2 planner creates a plan to achieve goal.
-• **Execute plan**: Actions sent to API.
+* **Speech to text**: Audio signal is translated to text string.
+* **Infer goal**: The text is mapped to user intent.
+* **Create plan**: The SHOP2 planner creates a plan to achieve goal.
+* **Execute plan**: Actions sent to API.
 
 ##MIDCA ROS Interface##
 We added an application programming interface (API) to MIDCA_1.4 to communicate with ROS and a Baxter humanoid robot. It is responsible for sending messages to ROS as requested by MIDCA, and for placing messages received in appropriate queues for MIDCA to process. We created other ROS nodes which are responsible for doing specific actions, such as moving the Baxter’s arms, and for getting object representations. These communicate with MIDCA through the API.
