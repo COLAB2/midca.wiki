@@ -124,31 +124,25 @@ from when they are begun to when they are declared completed.
 
 8) Lower-level details of planning and action
 
-    -planning methods and operators for this demo are in the _planning/asynch
+* planning methods and operators for this demo are in the _planning/asynch
     folder.
 
-    -low-level methods - see the point_to example in 6) - are defined in
-    _planning/asynch/asynch.py
-    
-    -Each Asynch[ronous]Action - a low-level method - defines an isComplete
-    python function and an executeFunc function, which are passed into the
-    constructor as arguments. These methods fully define the behavior of the
-    action. So, for example, the do_point() AsynchAction's isComplete function
-    checks MIDCA's memory for feedback indicating the actions's completion or
-    failure, then updates its status as appropriate. The execute function
-    searches memory for the last known location of the object given as an
-    argument (from the high-level plan), then creates a ROS message containing
-    that location and a command id - for later feedback - and requests that
-    RosMidca broadcast the message.
+* low-level methods - see the point_to example in 6) - are defined in planning/asynch/asynch.py
+   
+* Each Asynch[ronous]Action - a low-level method - defines an isComplete
+python function and an executeFunc function, which are passed into the
+ constructor as arguments. These methods fully define the behavior of the
+action. So, for example, the do_point() AsynchAction's isComplete function
+checks MIDCA's memory for feedback indicating the actions's completion or
+failure, then updates its status as appropriate. The execute function
+searches memory for the last known location of the object given as an
+ argument (from the high-level plan), then creates a ROS message containing
+that location and a command id - for later feedback - and requests that
+RosMidca broadcast the message.
 
-    -This setup means that if external effectors change their input requirements,
-    MIDCA's high-level planning can stay the same, but the interface between
-    the two defined in asynch.py must change. Specifically, a new AsynchAction
-    must be created for each new behavior type, though this process could be
-    automated to some degree.
+* This setup means that if external effectors change their input requirements, MIDCA's high-level planning can stay the same, but the interface between the two defined in asynch.py must change. Specifically, a new AsynchAction must be created for each new behavior type, though this process could be automated to some degree.
 
-    -As an aside, the mirror of the last point with respect to perception
-    rather than action is also true. See the note after 1).
+* As an aside, the mirror of the last point with respect to perception rather than action is also true. See the note after 1).
 
 
 
