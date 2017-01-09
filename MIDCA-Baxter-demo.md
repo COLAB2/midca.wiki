@@ -145,5 +145,16 @@ RosMidca broadcast the message.
 * As an aside, the mirror of the last point with respect to perception rather than action is also true. See the note after 1).
 
 
+##Camera Calibration
+
+Camera calibration:
+We use the Baxter’ right hand camera to observe the table and use the color of the objects to find where it is in the image. Then using camera calibration we find the location of the objects on the table plane.
+The ROS service called “Right_hand_camera” is created to retrieve the image from Baxter’ right hand camera that subscribed to the topic /cameras/right_hand_camera/image, where the images coming from camera are published. Upon calling this service, it stores and returns the last image published.
+To get the coordinates of a pixel on the table plane from coordinates of the object in the image, we performed a calibration task before running MIDCA. In this calibration, we marked four points on the table and sample them moving the Baxter’ left arm to each point to get the position of the end-effector of the left arm. Then we can visualize them in the image and the corresponding pixels by clicking on those points on the image.
+With those points, we can calculate a matrix H that represents a linear transform between points in the floor and points in the image, called a homography. Using the inverse matrix H, given a pixel in the image we can calculate the coordinate of an object in the table plane.
+We use the OpenCV library to recognize an object by its color. To do this, we filter pixels from a certain range in HSV  color space that correspond to the colors we are looking for, then we transform the image into black and white. Let’s say red is the current color, it uses the filter to change every red pixel to white, and every other pixel to black. Then it finds the largest contour on the image which represents the object. Then the algorithm finds the center of this contour as the selected pixel and using the inverse matrix H it finds the object position on the table plane.
+For each defined HSV range, this algorithm finds the location of that colored object on the table plane and adds it to a list. MIDCA will receive a list of objects that are visible in the current scene, with the information on their color and location.
+
+
 
 
