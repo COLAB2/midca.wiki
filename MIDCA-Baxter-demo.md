@@ -19,13 +19,12 @@ published
 * must be changed in asynch.py and in point effector node (garbbing.py
     reads asynch's value)
 
-I. External steps (sensors and effectors)
- -These can be started in any order, but must all be started for the demo
- to work.
+###External steps (sensors and effectors)
+These can be started in any order, but must all be started for the demo to work.
 
 1) Start an external object detection ROS node which publishes as string
 messages on obj_pos topic.  Implementation in baxter_srv repository: baxter_srv/experiment/OD.py
-This node finds the location of known objects in the image received form Baxter right hand camera. It uses openCv libraries. It detects the objects using their color. Each color is specified in HSV range. More color ranges can be added here to detect more objects. 
+This node finds the location of known objects in the image received form Baxter's right hand camera. It uses openCv libraries. It detects the objects using their color. Each color is specified in HSV range. More color ranges can be added here to detect more objects. 
 
 2) Start an external voice recognition node which publishes utterances as string
 messages on UTTERANCE_TOPIC. Implementation is currently in the baxter_cog
