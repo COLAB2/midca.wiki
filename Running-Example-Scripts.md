@@ -12,4 +12,4 @@ This script runs a version of MIDCA in the arsonist domain. The arsonist domain 
 
 After MIDCA goes through a few cycles, you will see some blocks catch on fire. In the visual ascii drawing, this is represented by the `*` around the block's label. When a block catches on fire, MIDCA will pursue a goal to catch the arsonist (specifically named "Gui Montag" in this example). After Gui Montag has been apprehended, MIDCA will put out all the fires and continue stacking blocks. 
 
-Next:[MIDCA Runtime Commands](Runtime-Commands)
+Next: [MIDCA Runtime Commands](Runtime-Commands)
