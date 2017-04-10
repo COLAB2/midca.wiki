@@ -8,4 +8,4 @@ The wiki includes instructions on installing and running MIDCA as well as custom
 
 [Getting Started with MIDCA.](Getting-Started)
 
-[FAQ](F.-A.-Q.)
+[FAQ](F.-A.-Q)
