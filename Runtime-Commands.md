@@ -167,3 +167,4 @@ This will allow you to see variables in MIDCA's memory. This is useful when you 
 
 Turn off / on meta output. It is useful to turn this off to reduce the amount of text seen while running MIDCA. The first time you run this command it will turn the meta output OFF and then you can turn it on later by running the command again.
 
+Next: [How to Add a New Domain to MIDCA](How-to-Add-a-New-Domain)
