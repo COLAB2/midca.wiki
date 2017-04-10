@@ -37,6 +37,6 @@ This is summarized in the following steps:
 
 6. (IMPORTANT) modify MIDCA/setup.py to include the new domain folder
 
-Next: [Adding a Resource](Adding-a-Resource)
+Next: [Adding a Resource](Tutorial:-Adding-a-Resource)
 
 
