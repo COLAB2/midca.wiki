@@ -11,3 +11,5 @@ To see the current state, run the command: `show`
 This script runs a version of MIDCA in the arsonist domain. The arsonist domain (Paisner, Matt, et al. 2013) is a blocksworld-based domain with an unseen arsonist lighting blocks on fire (fire is a dynamic quality of the arsonist domain; at any time a block can be put on fire regardless of the agent's actions). Goals will be automatically created by TF-Trees (see Maynord, Michael, et al. (2013) for more detail) in the Interpret phase. The user is also able to insert goals.
 
 After MIDCA goes through a few cycles, you will see some blocks catch on fire. In the visual ascii drawing, this is represented by the `*` around the block's label. When a block catches on fire, MIDCA will pursue a goal to catch the arsonist (specifically named "Gui Montag" in this example). After Gui Montag has been apprehended, MIDCA will put out all the fires and continue stacking blocks. 
+
+Next:[MIDCA Runtime Commands](Runtime-Commands)
