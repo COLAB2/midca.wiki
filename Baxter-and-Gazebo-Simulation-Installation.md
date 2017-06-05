@@ -4,7 +4,7 @@
 
 # INSTALLATION INSTRUCTIONS
 1. WORKSTATION SETUP
-Follow steps from 1 to 4 from the reference link:  [Workstation Setup](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)>  (ROS Indigo version)
+Follow steps from 1 to 4 from the reference link:  [Workstation Setup](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)  (ROS Indigo version)
 2. SIMULATOR SETUP
 Follow steps to install GAZEBO from the reference link : [Simulator Installation](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation) (ROS Indigo version)
 3. MIDCA
