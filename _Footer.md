@@ -1,1 +1,1 @@
-Go to [MIDCA Home](https://github.com/mclumd/MIDCA/wiki) page
+Go to [MIDCA Home](https://github.com/COLAB2/midca/wiki) page
