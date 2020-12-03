@@ -11,4 +11,4 @@ To better understand the MIDCA code, the following conditions represent MIDCA un
 * **Condition 5**. No plan or arsonist. A fire exists in initial state. Two goals exist. One to build a tower and another to extinguish the fire. How does Intend work?
 * **Condition 6**. The arsonist demo. How does it differ from the other conditions? How exactly does Interpret work? How does Eval do the scoring?
 
-## Go to [Discussion](https://github.com/mclumd/MIDCA/wiki/Discussion) page
+## Go to [Discussion](https://github.com/COLAB2/midca/wiki/Discussion) page
