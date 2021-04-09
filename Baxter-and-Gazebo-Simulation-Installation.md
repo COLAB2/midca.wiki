@@ -8,7 +8,7 @@ Follow steps from 1 to 4 from the reference link:  [Workstation Setup](http://sd
 2. SIMULATOR SETUP
 Follow steps to install GAZEBO from the reference link : [Simulator Installation](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation) (ROS Indigo version)
 3. MIDCA
-Follow instructions from the reference link to install MIDCA : [MIDCA](https://github.com/mclumd/MIDCA/wiki/Getting-Started)
+Follow instructions from the reference link to install MIDCA : [MIDCA](https://github.com/COLAB2/midca/wiki/Getting-Started)
 4. DEPENDENCIES
 A. Pocket Sphinx
 
