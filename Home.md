@@ -1,8 +1,8 @@
 Welcome to the MIDCA wiki!
 
-The latest version of MIDCA is 1.4, please find the corresponding wiki here:
+The latest version of MIDCA is 1.5, please find the corresponding wiki here:
 
-[MIDCA v1.4 Home](MIDCA-v1.4-Home)
+[MIDCA v1.5 Home](MIDCA-v1.5-Home)
 
 The wiki includes instructions on installing and running MIDCA as well as customizing MIDCA for your own projects. See right-hand side bar for more wiki pages.
 
